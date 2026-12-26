@@ -1,0 +1,1 @@
+var e=`/_astro/canvas-pine.BWDFr3Vc.css`;export{e as default};
