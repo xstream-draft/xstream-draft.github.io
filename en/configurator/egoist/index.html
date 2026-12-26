@@ -46,6 +46,9 @@ const release = false;
         var img = document.querySelector('.xs-loading-overlay__poster--l2');
         var ov = document.getElementById('xs-loading-overlay');
         if (!img || !ov) return;
+        function own() { if (img.naturalWidth) { img.width = img.naturalWidth; img.height = img.naturalHeight; } }
+        img.onload = own;
+        own();
         var meta = JSON.parse(img.getAttribute('data-l2') || '{}');
         var fastPoster = (document.documentElement.getAttribute('data-sp') || '').split(/\s+/).indexOf('poster') !== -1;
         var heldPoster = null, posterView = '';
