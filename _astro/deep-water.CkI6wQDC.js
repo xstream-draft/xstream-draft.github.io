@@ -1,0 +1,1 @@
+var e=`/_astro/deep-water.DEea2RWH.css`;export{e as default};

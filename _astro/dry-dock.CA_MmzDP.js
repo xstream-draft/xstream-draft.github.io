@@ -1,0 +1,1 @@
+var e=`/_astro/dry-dock.C70k0k7k.css`;export{e as default};
