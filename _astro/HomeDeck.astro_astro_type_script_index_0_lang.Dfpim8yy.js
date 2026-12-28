@@ -1,0 +1,1 @@
+import{n as e}from"./tipSide.DhSW8ECV.js";e();

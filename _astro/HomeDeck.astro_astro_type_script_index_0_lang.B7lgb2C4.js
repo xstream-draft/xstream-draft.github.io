@@ -1,1 +1,0 @@
-import{n as e}from"./tipSide.DShtnte_.js";e();
